@@ -1,0 +1,215 @@
+[
+  {
+    "id": 1,
+    "name": "Cox’s Bazar Beach ",
+    "category_id": 1,
+    "price": 12000,
+    "duration": "3 Days 2 Nights",
+    "location": "Cox’s Bazar, Bangladesh",
+    "rating": 4.7,
+    "image": "https://i.ibb.co.com/gZT6NxPc/american-parks-1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Sundarban Adventure",
+    "category_id": 4,
+    "price": 18000,
+    "duration": "4 Days 3 Nights",
+    "location": "Sundarban, Bangladesh",
+    "rating": 4.9,
+    "image": "https://i.ibb.co.com/XrvWP2hs/jakarta-indonesia-1.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Bandarban Hill Discovery",
+    "category_id": 8,
+    "price": 15000,
+    "duration": "3 Days 2 Nights",
+    "location": "Bandarban, Bangladesh",
+    "rating": 4.8,
+    "image":  "https://i.ibb.co.com/GQkbLfSF/win-cities-01-1.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Dhaka City Heritage Tour",
+    "category_id": 5,
+    "price": 8000,
+    "duration": "1 Day",
+    "location": "Dhaka, Bangladesh",
+    "rating": 4.5,
+    "image": "https://i.ibb.co.com/5gN7V2fT/h3-about-imag-01.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Saint Martin Island Getaway",
+    "category_id": 1,
+    "price": 14000,
+    "duration": "3 Days 2 Nights",
+    "location": "Saint Martin, Bangladesh",
+    "rating": 4.9,
+    "image": "https://i.ibb.co.com/LzhBdysL/h3-about-imag-02.jpg" 
+  },
+  {
+    "id": 6,
+    "name": "Nepal Mountain Trek",
+    "category_id": 2,
+    "price": 35000,
+    "duration": "6 Days 5 Nights",
+    "location": "Pokhara, Nepal",
+    "rating": 4.8,
+    "image": "https://i.ibb.co.com/gZT6NxPc/american-parks-1.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Dubai Desert Safari",
+    "category_id": 9,
+    "price": 42000,
+    "duration": "2 Days 1 Night",
+    "location": "Dubai, UAE",
+    "rating": 4.9,
+    "image": "https://i.ibb.co.com/BH5f0Vq1/dubai-city-01-1.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Maldives Honeymoon Delight",
+    "category_id": 6,
+    "price": 95000,
+    "duration": "5 Days 4 Nights",
+    "location": "Maldives",
+    "rating": 5.0,
+    "image":"https://i.ibb.co.com/HMVCrVs/h1-destination-02.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Thailand City Explorer",
+    "category_id": 5,
+    "price": 30000,
+    "duration": "4 Days 3 Nights",
+    "location": "Bangkok",
+    "rating": 4.6,
+    "image": "https://i.ibb.co.com/bgwCQTHQ/h1-destination-04.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Kashmir Paradise Tour",
+    "category_id": 8,
+    "price": 40000,
+    "duration": "5 Days 4 Nights",
+    "location": "Kashmir, India",
+    "rating": 4.8,
+    "image": "https://i.ibb.co.com/JWM19VQ8/h3-destination-01.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Egypt Pyramids & Nile Cruise",
+    "category_id": 10,
+    "price": 70000,
+    "duration": "6 Days 5 Nights",
+    "location": "Cairo, Egypt",
+    "rating": 4.7,
+    "image": "https://i.ibb.co.com/JF8QhZnj/h4-destination-01.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Bali Beach Paradise",
+    "category_id": 1,
+    "price": 50000,
+    "duration": "5 Days 4 Nights",
+    "location": "Bali, Indonesia",
+    "rating": 4.9,
+    "image": "https://i.ibb.co.com/prfZjWg1/h4-destination-03.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Amazon Rainforest Expedition",
+    "category_id": 4,
+    "price": 85000,
+    "duration": "7 Days 6 Nights",
+    "location": "Brazil",
+    "rating": 4.9,
+    "image": "https://i.ibb.co.com/TDJc8m6c/h4-destination-04.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Rome Historical Walk",
+    "category_id": 10,
+    "price": 45000,
+    "duration": "3 Days 2 Nights",
+    "location": "Rome, Italy",
+    "rating": 4.7,
+    "image": "https://i.ibb.co.com/LzhBdysL/h3-about-imag-02.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Bangkok River Cruise",
+    "category_id": 7,
+    "price": 25000,
+    "duration": "2 Days 1 Night",
+    "location": "Bangkok",
+    "rating": 4.6,
+    "image": "https://i.ibb.co.com/GQkbLfSF/win-cities-01-1.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Paris Romantic Escape",
+    "category_id": 6,
+    "price": 90000,
+    "duration": "4 Days 3 Nights",
+    "location": "Paris, France",
+    "rating": 4.9,
+    "image": "https://i.ibb.co.com/ZpzPJrGt/modern-stefano-1.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Tokyo City Lights",
+    "category_id": 5,
+    "price": 60000,
+    "duration": "4 Days 3 Nights",
+    "location": "Tokyo, Japan",
+    "rating": 4.8,
+    "image": "https://i.ibb.co.com/mVHJYnYX/southwestern-switzerland-1.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Grand Canyon Hiking Trip",
+    "category_id": 2,
+    "price": 55000,
+    "duration": "3 Days 2 Nights",
+    "location": "Arizona, USA",
+    "rating": 4.8,
+    "image": "https://i.ibb.co.com/JWM19VQ8/h3-destination-01.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Kenya Safari Experience",
+    "category_id": 4,
+    "price": 95000,
+    "duration": "6 Days 5 Nights",
+    "location": "Nairobi, Kenya",
+    "rating": 5.0,
+    "image": "https://i.ibb.co.com/RkXcMd8f/manhattan-trip-03-1.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Petra Ancient City Tour",
+    "category_id": 10,
+    "price": 65000,
+    "duration": "3 Days 2 Nights",
+    "location": "Petra, Jordan",
+    "rating": 4.8,
+    "image": "https://i.ibb.co.com/GQkbLfSF/win-cities-01-1.jpg"
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+
+

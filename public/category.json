@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "name": "Beach Tours",
+    "description": "Relaxing seaside experiences with sun, sand, and surf.",
+    "image": "https://example.com/images/categories/beach.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Adventure Tours",
+    "description": "Thrilling activities like hiking, rafting, and mountain climbing.",
+    "image": "https://example.com/images/categories/adventure.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Cultural Tours",
+    "description": "Explore heritage sites, local traditions, and historic landmarks.",
+    "image": "https://example.com/images/categories/cultural.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Wildlife Tours",
+    "description": "Discover exotic animals and natural reserves.",
+    "image": "https://example.com/images/categories/wildlife.jpg"
+  },
+  {
+    "id": 5,
+    "name": "City Tours",
+    "description": "Visit iconic landmarks, museums, and local attractions.",
+    "image": "https://example.com/images/categories/city.jpg"
+  },
+  
+  {
+    "id": 6,
+    "name": "Historical Tours",
+    "description": "Step back in time visiting ancient ruins and monuments.",
+    "image": "https://example.com/images/categories/historical.jpg"
+  }
+]

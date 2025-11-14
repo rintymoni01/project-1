@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@plugin "daisyui";
+  
+
+.bgp{
+background-color: #560CE3;
+}
+.tc{
+    color: #560CE3;
+}
+.tp{
+    color: white;
+    font-size: 16px;
+}
+.cp{
+    color: #6A7282;
+    font-size: 16px;
+}
