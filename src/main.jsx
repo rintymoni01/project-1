@@ -41,6 +41,8 @@ const router = createBrowserRouter([
 ]);
 const root = document.getElementById("root");
 
+// miss rinty moni
+
 ReactDOM.createRoot(root).render(
   <RouterProvider router={router} />,
 );
