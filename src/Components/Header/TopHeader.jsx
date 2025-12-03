@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { FiPhone } from "react-icons/fi";
 import { LuUserRound } from "react-icons/lu";
@@ -9,164 +9,119 @@ import { GoClock } from "react-icons/go";
 import { PiMoneyWavyThin } from "react-icons/pi";
 
 const TopHeader = () => {
+  const [openMenu, setOpenMenu] = useState(false);
+
   return (
-    <div className='relative h-[700px] bg-center bg-cover bg-[url("src/assets/Image/img.jpg")]'>
-      
-      {/* ⬇️ Dark overlay (shadow / jhapsa effect) */}
-      <div className='absolute inset-0 bg-black/40 z-0'></div>
-      
-      {/* Top Navbar */}
-      <div className='relative z-10 flex justify-between text-gray-100 font-semibold container mx-auto px-10 pt-8'>
-        <div>
-          <img src="src/assets/Image/logo-white.png" alt="logo" />
+    <div className="relative h-[700px] bg-center bg-cover" style={{ backgroundImage: "url(/Image/img.jpg)" }}>
+      {/* Overlay */}
+      <div className="absolute inset-0 bg-black/40 z-0"></div>
+
+      {/* Navbar */}
+      <div className="relative z-10 container mx-auto px-6 lg:px-10 py-6 flex flex-wrap items-center justify-between gap-4">
+        {/* Logo */}
+        <div className="flex items-center">
+          <img src="/Image/rrrrrr.png" alt="logo" className="h-10 md:h-12 w-auto object-contain" />
         </div>
 
-        <div className='flex pt-3 gap-6'>
-
-          <Link to="/">
-            <select className='bg-transparent text-white outline-none'>
-              <option className='text-black text-xs '>Home</option>
-              <option className='text-black text-xs '>Home 2</option>
-              <option className='text-black text-xs '>Home 3</option>
-              <option className='text-black text-xs '>Home 4</option>
-              <option className='text-black text-xs '>Home 5</option>
-            </select>
-          </Link>
-
-          <Link to="/features">
-            <select className='bg-transparent text-white outline-none'>
-              <option className='text-black text-xs '>Features</option>
-              <option className='text-black text-xs '>Trip</option>
-              <option className='text-black text-xs '>Trip Details</option>
-              <option className='text-black text-xs '>Activities</option>
-              <option className='text-black text-xs '>Wishlist</option>
-            </select>
-          </Link>
-
-          <Link to="/pages">
-            <select className='bg-transparent text-white outline-none'>
-              <option className='text-black text-xs '>Pages</option>
-              <option className='text-black text-xs '>About</option>
-              <option className='text-black text-xs '>Team</option>
-              <option className='text-black text-xs '>Faq</option>
-              <option className='text-black text-xs '>Login</option>
-              <option className='text-black text-xs '>Error</option>
-            </select>
-          </Link>
-
-          <Link to="/blog">
-            <select className='bg-transparent text-white outline-none'>
-              <option className='text-black text-xs '>Blog</option>
-              <option className='text-black text-xs '> Blog Grid</option>
-              <option className='text-black text-xs '>Details</option>
-            </select>
-          </Link>
-
-          <Link to="/contact">
-            <p>Contact</p>
-          </Link>
+        {/* Desktop Menu */}
+        <div className="hidden lg:flex items-center gap-6 text-white font-semibold">
+          <Link to="/" className="hover:text-[#560CE3]">Home</Link>
+          <Link to="/features" className="hover:text-[#560CE3]">Features</Link>
+          <Link to="/pages" className="hover:text-[#560CE3]">Pages</Link>
+          <Link to="/blog" className="hover:text-[#560CE3]">Blog</Link>
+          <Link to="/contact" className="hover:text-[#560CE3]">Contact</Link>
         </div>
 
-        {/* Right Side */}
-        <div className='flex gap-4 items-center'>
-          <div className='flex items-center gap-2'>
-            <FiPhone className='text-2xl' />
+        {/* Right Side (Desktop) */}
+        <div className="hidden lg:flex items-center gap-5 text-white">
+          <div className="flex items-center gap-2">
+            <FiPhone className="text-2xl" />
             <div>
-              <p className='text-sm'>Call us :</p>
-              <p className='text-sm'>+001834688332</p>
+              <p className="text-sm">Call us :</p>
+              <p className="text-sm">+001834688332</p>
             </div>
           </div>
 
-          <select className='bg-transparent text-white outline-none'>
-            <option className='text-black text-xs '>English</option>
-            <option className='text-black text-xs'>Arabic</option>
-            <option className='text-black text-xs'>Dutch</option>
-            <option className='text-black text-xs'>French</option>
-            <option className='text-black text-xs'>German</option>
-            <option className='text-black text-xs'>Italian</option>
-            <option className='text-black text-xs'>Russian</option>
-            <option className='text-black text-xs'>Spanish</option>
-          </select>
-
-          <div className='flex items-center gap-2 border border-gray-300 px-4 py-1 rounded-3xl hover:bg-[#560CE3] cursor-pointer'>
+          <div className="flex items-center gap-2 border border-gray-300 px-4 py-1 rounded-3xl hover:bg-[#560CE3] cursor-pointer">
             <LuUserRound />
             <p>Login</p>
           </div>
+        </div>
 
-          <CgMenu className='text-3xl cursor-pointer' />
+        {/* Hamburger Menu (Mobile) */}
+        <div className="flex lg:hidden">
+          <CgMenu
+            onClick={() => setOpenMenu(!openMenu)}
+            className="text-3xl text-white cursor-pointer"
+          />
         </div>
       </div>
 
+      {/* MOBILE DROPDOWN MENU */}
+      {openMenu && (
+        <div className="lg:hidden absolute top-20 left-0 w-full bg-white/95 rounded-md shadow-md z-20 p-6">
+          <ul className="flex flex-col gap-5 text-black text-lg font-medium">
+            <li>
+              <Link to="/" onClick={() => setOpenMenu(false)} className="hover:text-[#560CE3]">Home</Link>
+            </li>
+            <li>
+              <Link to="/features" onClick={() => setOpenMenu(false)} className="hover:text-[#560CE3]">Features</Link>
+            </li>
+            <li>
+              <Link to="/pages" onClick={() => setOpenMenu(false)} className="hover:text-[#560CE3]">Pages</Link>
+            </li>
+            <li>
+              <Link to="/blog" onClick={() => setOpenMenu(false)} className="hover:text-[#560CE3]">Blog</Link>
+            </li>
+            <li>
+              <Link to="/contact" onClick={() => setOpenMenu(false)} className="hover:text-[#560CE3]">Contact</Link>
+            </li>
+          </ul>
+        </div>
+      )}
+
       {/* Hero Section */}
-      <div className='relative z-10 flex flex-col items-center justify-center text-center text-white mt-20'>
-        <h3>* This Offer Valid Till 22 August</h3>
-        <h1 className='text-5xl font-bold border-b-4 border-white pb-3 mt-3'>
-          Maldives Island
-        </h1>
-        <p className='py-3 w-[60%]'>
-          When An Unknown Printer Took A Galley Of Type And Scrambled It To Make A Type Specimen Book
-        </p>
-        <h2 className='text-2xl font-semibold pb-3'>
-          Booking Start From <span className='text-xl'>$</span>
-          <span className='text-4xl font-bold'>299</span> /night
+      <div className="relative z-10 text-white text-center mt-10 px-4">
+        <h3 className="text-sm md:text-md">* This Offer Valid Till 22 August</h3>
+        <h1 className="text-3xl md:text-5xl font-bold border-b-4 border-white pb-3 mt-3 inline-block">Maldives Island</h1>
+        <p className="py-3 w-full md:w-[60%] mx-auto text-sm md:text-base">When An Unknown Printer Took A Galley Of Type...</p>
+        <h2 className="text-xl md:text-2xl font-semibold pb-3">
+          Booking Start From $<span className="text-3xl md:text-4xl font-bold">299</span> /night
         </h2>
         <Link to="/page">
-        <button className='bg-[#560CE3] hover:bg-[#400bbf] text-white px-6 py-3 rounded-md mt-4 shadow-lg'>
-          TAKE A TOUR
-        </button>
+          <button className="bg-[#560CE3] hover:bg-[#400bbf] text-white px-6 py-3 rounded-md mt-4 shadow-lg">
+            TAKE A TOUR
+          </button>
         </Link>
       </div>
 
       {/* Floating Search Box */}
-      <div className='absolute bottom-[-40px] left-1/2 transform -translate-x-1/2 bg-white shadow-2xl rounded-xl flex items-center gap-6 px-3 py-5 text-gray-700 z-20'>
-        <div className='flex gap-1 items-center text-xs'>
-          <CiLocationOn className='text-xl text-[#560CE3]' />
-         <select name="" id="">
-            <option value="">Location</option>
-            <option value="">East Norway</option>
-            <option value="">Maldives City</option>
-            <option value="">New York, USA</option>
-            <option value="">Rome City</option>
-            <option value="">New York City</option>
-            
-
-
-
+      <div className="absolute bottom-[-40px] left-1/2 transform -translate-x-1/2 bg-white shadow-2xl rounded-xl z-20 flex flex-col sm:flex-row items-center gap-6 px-5 py-6 w-[90%] sm:w-auto">
+        <div className="flex gap-2 items-center text-xs">
+          <CiLocationOn className="text-xl text-[#560CE3]" />
+          <select>
+            <option>Location</option>
           </select>
         </div>
-
-        <div className='flex gap-1 items-center text-xs'>
-          <GiPikeman className='text-xl text-[#560CE3]' />
-          <select name="" id="">
-            <option value="">Trip Types</option>
-            <option value="">Camping</option>
-            <option value="">Historic City</option>
-            <option value="">Rooftop Dining</option>
-            <option value="">Rome City</option>
-            <option value="">Dining</option>
-            
-
-
-
+        <div className="flex gap-2 items-center text-xs">
+          <GiPikeman className="text-xl text-[#560CE3]" />
+          <select>
+            <option>Trip Types</option>
           </select>
-          
         </div>
-
-        <div className='flex gap-1 items-center text-xs'>
-          <GoClock className='text-xl text-[#560CE3]' />
+        <div className="flex gap-2 items-center text-xs">
+          <GoClock className="text-xl text-[#560CE3]" />
           <p>0 Days - 7 Days</p>
         </div>
-
-        <div className='flex gap-2 items-center text-xs'>
-          <PiMoneyWavyThin className='text-xl text-[#560CE3]' />
+        <div className="flex gap-2 items-center text-xs">
+          <PiMoneyWavyThin className="text-xl text-[#560CE3]" />
           <p>$11 - $450</p>
         </div>
-
         <Link to="/blog">
-        <button className='flex items-center gap-2 bg-[#FD5631] hover:bg-[#e84a28] text-white px-5 py-3 rounded-md'>
-          <CiSearch className='text-xl' />
-          Search
-        </button>
+          <button className="flex items-center gap-2 bg-[#FD5631] hover:bg-[#e84a28] text-white px-5 py-3 rounded-md">
+            <CiSearch className="text-xl" />
+            Search
+          </button>
         </Link>
       </div>
     </div>

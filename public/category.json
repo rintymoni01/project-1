@@ -7,13 +7,13 @@
   },
   {
     "id": 2,
-    "name": "Adventure Tours",
+    "name": "Adventure ",
     "description": "Thrilling activities like hiking, rafting, and mountain climbing.",
     "image": "https://example.com/images/categories/adventure.jpg"
   },
   {
     "id": 3,
-    "name": "Cultural Tours",
+    "name": "Cultural ",
     "description": "Explore heritage sites, local traditions, and historic landmarks.",
     "image": "https://example.com/images/categories/cultural.jpg"
   },
@@ -32,7 +32,7 @@
   
   {
     "id": 6,
-    "name": "Historical Tours",
+    "name": "Historical ",
     "description": "Step back in time visiting ancient ruins and monuments.",
     "image": "https://example.com/images/categories/historical.jpg"
   }

@@ -3,9 +3,13 @@ import SectionHeader from '../../../Components/Sheard/SectionHeader';
 
 const HomeSection = () => {
     return (
-        <div className='items-center text-center container mx-auto px-18 w-140 mt-10'>
-            <SectionHeader colorHeadding={"Explore the world"} heading={"Our Amazing Featured Tour Package The World"}  ></SectionHeader>
-        </div>
+       <div className="text-center container mx-auto mt-10 px-4 md:px-10 lg:px-18 max-w-3xl">
+  <SectionHeader
+    colorHeadding="Explore the world"
+    heading="Our Amazing Featured Tour Package The World"
+  />
+</div>
+
     );
 };
 
